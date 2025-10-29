@@ -1,0 +1,1 @@
+ces code nous permet de savoir les nombre qui apparesson dans un tableau un nombre impaire de fois
